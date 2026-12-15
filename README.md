@@ -8,11 +8,13 @@ natural language processing, machine learning evaluation, and the
 reliability of AI systems — in particular, how models fail, how those
 failures can be measured rigorously, and how they might be mitigated.
 
-I currently contribute to the Termolator project at NYU Courant, working
-on automatic terminology extraction, multilingual pipeline reliability,
-and corpus-based evaluation. More broadly, I am interested in trustworthy
-and secure AI, including the robustness of language and representation-
-learning systems under distribution shift and adversarial perturbation.
+I currently contribute to the **Termolator** project at NYU Courant,
+focusing on automatic terminology extraction, multilingual pipeline
+reliability, and corpus-based evaluation. More broadly, I am interested
+in trustworthy and secure AI, including the robustness of language and
+representation-learning systems under distribution shift and adversarial
+perturbation. Outside research, I build the frontend of
+**[Seeding Sage](https://seedingsage.com/)**, a financial-education platform.
 
 [LinkedIn](https://www.linkedin.com/in/gordonzou1) ·
 [Email](mailto:gordonchauhongching@gmail.com)
@@ -25,73 +27,57 @@ learning systems under distribution shift and adversarial perturbation.
 - Information diffusion on networks
 - Trustworthy AI and AI security (emerging interest)
 
-## Selected research
+## Selected work
 
-### Termolator: automatic terminology extraction
+| Project | Focus | My work |
+| :--- | :--- | :--- |
+| [Termolator](https://github.com/kechavious/The_Termolator) | NLP · Computational linguistics | Contributions to an existing terminology-extraction system: pipeline refactoring, evaluation across four corpora, and cross-lingual error analysis. |
+| [AG News classification](https://github.com/kechavious/News-Topic-Classification-Using-Machine-Learning-and-Transformer-Based-Models) | Machine learning · Text classification | Collaborative comparison of BERT (94.25% test accuracy) and TF–IDF baselines, with paired statistical analysis and auditable evaluation of saved predictions. |
+| [Network topology & diffusion](https://github.com/kechavious/network-topology-diffusion) | Network science · Simulation | A reproducible study of finite-horizon diffusion across random, scale-free, and small-world networks, with independent graph replicates and uncertainty estimates. |
 
-Contributions to an existing terminology-extraction system developed at
-NYU Courant. The work focuses on the reliability of multilingual
-extraction pipelines and on corpus-based evaluation: how extraction
-quality varies across corpora and languages, and where systematic errors
-arise. Contributions include pipeline refactoring, evaluation across four
-corpora, and cross-lingual error analysis characterising failure modes
-by language and corpus characteristics.
+## Research
 
-[Repository](https://github.com/kechavious/The_Termolator)
+My current work emphasises transparent methods, reproducible experiments,
+and careful interpretation of results — including explicit discussion of
+limitations.
 
-### News topic classification: TF–IDF baselines and BERT
+- **[News topic classification: TF–IDF baselines and BERT](https://github.com/kechavious/News-Topic-Classification-Using-Machine-Learning-and-Transformer-Based-Models/blob/main/writeup/paper.pdf)**
+  — collaborative research manuscript. Fine-tuned BERT achieves 94.25%
+  accuracy on the AG News test set, outperforming TF–IDF baselines;
+  includes paired prediction analysis (bootstrap confidence intervals,
+  McNemar's test) and reproducibility limits.
+- **[Network topology and finite-horizon diffusion dynamics](https://github.com/kechavious/network-topology-diffusion/blob/main/docs/paper.pdf)**
+  — computational study originally developed as NYU coursework. Finds
+  that topology rankings depend on the summary metric chosen; includes
+  seeded simulations, graph-level uncertainty, and a discussion of model
+  assumptions.
 
-A collaborative study comparing classical machine-learning baselines with
-a fine-tuned transformer model for news topic classification on the AG
-News corpus (108,000 training examples; 7,600 test examples). Fine-tuned
-BERT achieves 94.25% test accuracy, outperforming TF–IDF with logistic
-regression by 2.45 percentage points and TF–IDF with Naive Bayes by 4.01
-points. Beyond aggregate accuracy, the study conducts paired statistical
-analysis (bootstrap 95% confidence intervals; McNemar's test) and
-qualitative error analysis on saved predictions, so that every reported
-comparison can be audited from the released artefacts.
-
-[Repository](https://github.com/kechavious/News-Topic-Classification-Using-Machine-Learning-and-Transformer-Based-Models) ·
-[Manuscript](https://github.com/kechavious/News-Topic-Classification-Using-Machine-Learning-and-Transformer-Based-Models/blob/main/writeup/paper.pdf)
-
-### Network topology and finite-horizon diffusion dynamics
-
-A reproducible simulation study of how network topology shapes
-information diffusion over a finite time horizon. Using seeded
-simulations on 800-node Erdős–Rényi, Barabási–Albert, and
-Watts–Strogatz networks (five independent graph replicates per setting;
-30 simulations per transmission probability; 22,050 trial outcomes in
-total), the study finds that topology rankings depend on the summary
-metric chosen: Barabási–Albert networks reach 50% adoption at a lower
-fitted midpoint than Erdős–Rényi networks (0.111 vs. 0.139), yet both
-reach the sampled 80% adoption threshold at the same transmission
-probability (p = 0.20). Finite-horizon diffusion therefore cannot be
-summarised by a single statistic without loss. This is a stylised study
-on synthetic networks, and its results characterise the model rather
-than diffusion on real social platforms.
-
-[Repository](https://github.com/kechavious/network-topology-diffusion) ·
-[Manuscript](https://github.com/kechavious/network-topology-diffusion/blob/main/docs/paper.pdf)
-
-## Methods and tools
+## Technologies & methods
 
 **Languages:** Python · Java · TypeScript / JavaScript · SQL
 
 **Machine learning & NLP:** PyTorch · Hugging Face Transformers ·
-scikit-learn · BERT · corpus evaluation · error analysis
+scikit-learn · BERT · Corpus evaluation · Error analysis
 
-**Software & data systems:** React · Next.js · Spring Boot · REST APIs ·
-Apache Spark · Apache Flink · Apache Kafka · Git · GitHub Actions · Linux
+**Software:** React · Next.js · Spring Boot · REST APIs · Git ·
+GitHub Actions · Linux / WSL2
 
-## Background
+**Data engineering:** Apache Spark · Apache Flink · Apache Kafka ·
+ETL pipelines · Relational modeling
 
-**New York University** — B.A. in Computer Science, minor in Mathematics,
-expected May 2027.
+## Background & contact
 
-Outside research, I build the frontend of
-[Seeding Sage](https://seedingsage.com/), a financial-education platform.
-I previously worked on distributed data pipelines at China Merchants
-Group, backend services at ETH Tech, and a generative-AI research survey
-during an apprenticeship at Shopee.
+**New York University** — B.A. in Computer Science, minor in Mathematics ·
+Expected May 2027
 
-Based in the New York metropolitan area.
+Previously worked on distributed data pipelines at **China Merchants
+Group**, backend services at **ETH Tech**, and a generative-AI research
+survey during an apprenticeship at **Shopee**.
+
+I am interested in research opportunities in NLP, machine learning
+evaluation, and trustworthy AI, as well as AI/ML and software engineering
+roles.
+
+Based in the New York metropolitan area. Reach me on
+**[LinkedIn](https://www.linkedin.com/in/gordonzou1)** or at
+**[gordonchauhongching@gmail.com](mailto:gordonchauhongching@gmail.com)**.
